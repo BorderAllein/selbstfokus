@@ -1,10 +1,10 @@
 name: Artikel veröffentlichen
-# Montag, Mittwoch, Freitag um 9 Uhr deutscher Zeit.
+# Montag, Mittwoch, Donnerstag, Freitag um 9 Uhr deutscher Zeit (vier Beiträge pro Woche).
 # Zwei UTC-Zeiten decken Sommer- und Winterzeit ab, ein Zeitcheck lässt nur 9 und 10 Uhr Berliner Zeit durch.
 on:
   schedule:
-    - cron: '0 7 * * 1,3,5'
-    - cron: '0 8 * * 1,3,5'
+    - cron: '0 7 * * 1,3,4,5'
+    - cron: '0 8 * * 1,3,4,5'
   workflow_dispatch:
 permissions:
   contents: write

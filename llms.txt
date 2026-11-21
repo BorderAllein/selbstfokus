@@ -1,6 +1,6 @@
 # Selbstfokus
 
-> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 11. November 2026.
+> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 21. November 2026.
 
 ## Säulen
 
@@ -15,6 +15,10 @@
 
 ## Artikel
 
+- [Selbstbestimmung: Warum Autonomie, Kompetenz und Verbundenheit motivieren](https://selbstfokus.de/artikel/selbstbestimmung-autonomie-kompetenz-verbundenheit/): Die Selbstbestimmungstheorie von Ryan und Deci erklärt, welche drei Grundbedürfnisse Motivation und Wohlbefinden prägen, und was das für Veränderungen im Alltag bedeutet.
+- [Gefühle annehmen: Was Akzeptanz mit psychischer Gesundheit zu tun hat](https://selbstfokus.de/artikel/selbstakzeptanz-und-wohlbefinden/): Wer Gefühle und Gedanken annimmt, statt sie zu bekämpfen, berichtet weniger negative Gefühle im Stress. Was drei Studien mit über 1.300 Menschen zeigen.
+- [Aktives Zuhören: Was die Forschung zu seiner Wirkung sagt](https://selbstfokus.de/artikel/aktives-zuhoeren-was-die-forschung-sagt/): Fühlen sich Menschen durch aktives Zuhören besser verstanden? Ein Experiment mit 115 Teilnehmenden zeigt Vorteile, aber kleine Effekte. Mit Einordnung und Übung.
+- [Prokrastination: Warum wir aufschieben und was die Forschung dazu sagt](https://selbstfokus.de/artikel/prokrastination-warum-wir-aufschieben/): Aufschieben ist kein Zeitproblem, sondern ein Selbstregulations-Problem. Was eine Meta-Analyse über 691 Zusammenhänge zu Ursachen zeigt und was Du daraus ableiten kannst.
 - [Big Five: Wie stabil ist Persönlichkeit, und was verändert sich?](https://selbstfokus.de/artikel/big-five-persoenlichkeit-veraendert-sich/): Die fünf Persönlichkeitsdimensionen erklärt und was Meta-Analysen mit über 240.000 Teilnehmenden zu Stabilität und Veränderung im Lebensverlauf zeigen.
 - [Bindungsstile bei Erwachsenen: Was die Forschung sagt](https://selbstfokus.de/artikel/bindungsstile-erwachsene-forschung/): Sicher, vermeidend, ängstlich: Was Bindungsstile sind, wie Hazan und Shaver sie auf Partnerschaften übertrugen und wie stabil sie nach Meta-Analysen sind.
 - [Einsamkeit: Was sie ist, wie sie wirkt und warum Alleinsein etwas anderes ist](https://selbstfokus.de/artikel/einsamkeit-was-die-forschung-zeigt/): Einsamkeit ist nicht einfach Alleinsein. Was Hawkley und Cacioppo über Wahrnehmung, Wachsamkeit, Schlaf und Gesundheit zeigen, und was das für den Umgang damit heißt.

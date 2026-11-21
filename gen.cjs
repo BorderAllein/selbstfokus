@@ -16,7 +16,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'content')).filter(f => /^article
 const ARTICLES = ALL.filter(a => !a.publishedAt || a.publishedAt <= TODAY).sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || '') || a.slug.localeCompare(b.slug));
 const BY = Object.fromEntries(ARTICLES.map(a => [a.slug, a]));
 const GLOSS = require('./content/glossar.cjs');
-const NET = Object.assign({}, require('./content/netzwerk.cjs'), require('./content/netzwerk2.cjs'));
+const NET = Object.assign({}, require('./content/netzwerk.cjs'), require('./content/netzwerk2.cjs'), require('./content/netzwerk3.cjs'));
 const SOCIAL = [['Instagram', 'https://www.instagram.com/cogether_official'], ['TikTok', 'https://www.tiktok.com/@borderallein_official'], ['YouTube', 'https://www.youtube.com/@cogether'], ['LinkedIn', 'https://de.linkedin.com/in/cogether']];
 // Fallback-Verlinkung: Artikel ohne Eintrag in content/netzwerk*.cjs bekommen 3 bis 4 Standardlinks je Säule. Jeder Artikel erhält mindestens einen Link auf cogether.de.
 const WK = s => 'https://cogether.de/wissen/' + s + '/', OBS = s => 'https://guidanceobservatory.com/analyses/' + s + '/';
