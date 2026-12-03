@@ -1,6 +1,6 @@
 # Selbstfokus
 
-> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 21. November 2026.
+> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 3. Dezember 2026.
 
 ## Säulen
 
@@ -15,6 +15,13 @@
 
 ## Artikel
 
+- [Hilfe suchen trotz Scham: Was ein Review mit 144 Studien über Stigma und Hilfesuche zeigt](https://selbstfokus.de/artikel/stigma-und-hilfe-suchen-was-studien-zeigen/): Warum suchen Menschen bei psychischen Belastungen so spät Hilfe? Ein Review mit 144 Studien und 90.189 Teilnehmenden zeigt, wie Stigma, Offenlegungssorgen und Selbstabwertung wirken.
+- [Selbstgespräch in der dritten Person: Was sieben Studien über Distanz zu sich selbst zeigen](https://selbstfokus.de/artikel/selbstgespraech-dritte-person-distanz-zu-sich-selbst/): Sich selbst mit dem eigenen Namen ansprechen, statt „ich“ zu sagen: Sieben Studien mit 585 Teilnehmenden zeigen, wie das Stress, Leistung und Bewertung beeinflussen kann.
+- [Mikropausen: Was kurze Pausen bei Energie und Leistung bringen](https://selbstfokus.de/artikel/mikropausen-kurze-pausen-bei-der-arbeit/): Helfen kurze Pausen zwischen Aufgaben? Eine Meta-Analyse mit 2.335 Teilnehmenden zeigt kleine Effekte auf Vitalität und Müdigkeit, bei der Leistung bleibt es unsicher.
+- [Resilienztraining: Was ein systematischer Überblick mit 14 Studien zeigt](https://selbstfokus.de/artikel/resilienztraining-was-die-studienlage-sagt/): Hilft Resilienztraining wirklich? Ein Review mit 14 Studien sieht Nutzen für Wohlbefinden und psychische Gesundheit, hält die Belege aber für vorläufig. Einordnung ohne Versprechen.
+- [Selbstreflexion und Einsicht: Warum Nachdenken über sich nicht automatisch klarer macht](https://selbstfokus.de/artikel/selbstreflexion-und-einsicht-nicht-dasselbe/): Selbstreflexion und Einsicht sind zwei verschiedene Dinge. Eine Skalenstudie zeigt: Reflexion hing mit mehr Anspannung zusammen, Einsicht mit weniger. Was das für Klarheit heißt.
+- [Soziale Beziehungen und Gesundheit: Was 148 Studien mit 308.849 Menschen zeigen](https://selbstfokus.de/artikel/soziale-beziehungen-und-lebenserwartung/): Menschen mit stärkeren sozialen Beziehungen hatten in einer Meta-Analyse eine um 50 Prozent höhere Überlebenswahrscheinlichkeit. Was das bedeutet und was nicht.
+- [Ziele erreichen: Warum Fortschritt beobachten wirkt](https://selbstfokus.de/artikel/ziele-erreichen-fortschritt-beobachten/): Wer den Fortschritt zu einem Ziel regelmäßig beobachtet, erreicht es eher. Was eine Meta-Analyse mit 138 Experimenten und fast 20.000 Teilnehmenden zeigt (d = 0,40).
 - [Selbstbestimmung: Warum Autonomie, Kompetenz und Verbundenheit motivieren](https://selbstfokus.de/artikel/selbstbestimmung-autonomie-kompetenz-verbundenheit/): Die Selbstbestimmungstheorie von Ryan und Deci erklärt, welche drei Grundbedürfnisse Motivation und Wohlbefinden prägen, und was das für Veränderungen im Alltag bedeutet.
 - [Gefühle annehmen: Was Akzeptanz mit psychischer Gesundheit zu tun hat](https://selbstfokus.de/artikel/selbstakzeptanz-und-wohlbefinden/): Wer Gefühle und Gedanken annimmt, statt sie zu bekämpfen, berichtet weniger negative Gefühle im Stress. Was drei Studien mit über 1.300 Menschen zeigen.
 - [Aktives Zuhören: Was die Forschung zu seiner Wirkung sagt](https://selbstfokus.de/artikel/aktives-zuhoeren-was-die-forschung-sagt/): Fühlen sich Menschen durch aktives Zuhören besser verstanden? Ein Experiment mit 115 Teilnehmenden zeigt Vorteile, aber kleine Effekte. Mit Einordnung und Übung.
