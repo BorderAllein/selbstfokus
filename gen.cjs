@@ -16,6 +16,8 @@ for (const f of fs.readdirSync(path.join(ROOT, 'content')).filter(f => /^article
 const ARTICLES = ALL.filter(a => !a.publishedAt || a.publishedAt <= TODAY).sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || '') || a.slug.localeCompare(b.slug));
 const BY = Object.fromEntries(ARTICLES.map(a => [a.slug, a]));
 const GLOSS = require('./content/glossar.cjs');
+const AUS = require('./content/ausbau.cjs');
+const withAus = a => { const x = AUS[a.slug]; if (!x) return a; const body = a.body.slice(); let i = body.length - 1; while (i > 0 && !body[i].h) i--; const add = [{ h: 'So belastbar ist der Befund' }, ...x.evidenz, { h: x.uebung.titel }, { ol: x.uebung.schritte }]; body.splice(i, 0, ...add); return Object.assign({}, a, { body }); };
 const NET = Object.assign({}, require('./content/netzwerk.cjs'), require('./content/netzwerk2.cjs'), require('./content/netzwerk3.cjs'), require('./content/netzwerk4.cjs'));
 const SOCIAL = [['Instagram', 'https://www.instagram.com/cogether_official'], ['TikTok', 'https://www.tiktok.com/@borderallein_official'], ['YouTube', 'https://www.youtube.com/@cogether'], ['LinkedIn', 'https://de.linkedin.com/in/cogether']];
 // Fallback-Verlinkung: Artikel ohne Eintrag in content/netzwerk*.cjs bekommen 3 bis 4 Standardlinks je Säule. Jeder Artikel erhält mindestens einen Link auf cogether.de.
@@ -136,7 +138,8 @@ const cardHtml = a => `<article class="card" style="--accent:${ACC[a.pillar]}"><
 const orgLd = { '@type': 'Organization', '@id': SITE + '/#org', name: 'BA Entertainment', url: SITE + '/', address: { '@type': 'PostalAddress', streetAddress: 'Alleestraße 15', postalCode: '42781', addressLocality: 'Haan', addressCountry: 'DE' }, email: 'info@cogether.de' };
 
 // ---------- Artikel ----------
-function articlePage(a) {
+function articlePage(a0) {
+  const a = withAus(a0);
   const au = AUTHORS[a.author], pl = pil(a.pillar);
   const srcs = a.sources.map(k => { if (!SRC[k]) throw new Error('Quelle fehlt: ' + k + ' in ' + a.slug); return SRC[k]; });
   const toc = a.body.filter(b => b.h).map((b, i) => ({ id: 'h' + (i + 1), t: b.h }));
