@@ -16,7 +16,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'content')).filter(f => /^article
 const ARTICLES = ALL.filter(a => !a.publishedAt || a.publishedAt <= TODAY).sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || '') || a.slug.localeCompare(b.slug));
 const BY = Object.fromEntries(ARTICLES.map(a => [a.slug, a]));
 const GLOSS = require('./content/glossar.cjs');
-const NET = Object.assign({}, require('./content/netzwerk.cjs'), require('./content/netzwerk2.cjs'), require('./content/netzwerk3.cjs'));
+const NET = Object.assign({}, require('./content/netzwerk.cjs'), require('./content/netzwerk2.cjs'), require('./content/netzwerk3.cjs'), require('./content/netzwerk4.cjs'));
 const SOCIAL = [['Instagram', 'https://www.instagram.com/cogether_official'], ['TikTok', 'https://www.tiktok.com/@borderallein_official'], ['YouTube', 'https://www.youtube.com/@cogether'], ['LinkedIn', 'https://de.linkedin.com/in/cogether']];
 // Fallback-Verlinkung: Artikel ohne Eintrag in content/netzwerk*.cjs bekommen 3 bis 4 Standardlinks je Säule. Jeder Artikel erhält mindestens einen Link auf cogether.de.
 const WK = s => 'https://cogether.de/wissen/' + s + '/', OBS = s => 'https://guidanceobservatory.com/analyses/' + s + '/';
@@ -34,6 +34,7 @@ const FB = {
   verbundenheit: [L('CoGether Wissen', 'Einsam trotz Menschen: Warum Du Dich allein fühlst und was hilft', WK('einsam-trotz-menschen-warum-du-dich-allein-fuehlst-und-was-hilft')), L('Podcast Gedankenkotze', 'Gedankenkotze: Folgen zum Thema Beziehungen', 'https://gedankenkotze.de/thema/beziehungen/'), POD]
 };
 const FALLBACK = a => (FB[a.pillar] || FB.selbstfuehrung).slice();
+const utm = (u, slug) => /^https:\/\/cogether\.de\//.test(u) ? u + (u.includes('?') ? '&' : '?') + 'utm_source=selbstfokus&utm_medium=artikel&utm_campaign=' + slug : u;
 const NLBOX = `<section class="nl wrap-narrow" aria-label="CoGether-Newsletter"><h2>Der CoGether-Newsletter</h2><p class="small">Impulse und neue Beiträge per E-Mail. Das Formular wird von cogether.de geladen (Double-Opt-in, jederzeit abbestellbar).</p><iframe id="nlf" title="CoGether-Newsletter anmelden" src="https://cogether.de/newsletter-embed/selbstfokus/" loading="lazy" height="330" style="width:100%;border:0"></iframe><script>window.addEventListener('message',function(e){if(e.origin==='https://cogether.de'&&e.data&&e.data.cgnl){var f=document.getElementById('nlf');if(f)f.style.height=(e.data.h+8)+'px'}});</script></section>`;
 
 // ---------- Hilfen ----------
@@ -181,7 +182,7 @@ ${a.faq && a.faq.length ? `<section class="faq"><h2>Häufige Fragen</h2>${a.faq.
 <section class="sources" id="quellen"><h2>Quellen</h2><ol>${srcs.map((s, i) => `<li id="q${i + 1}">${fixAmp(esc(s.t)).replace(/&amp;amp;/g, '&amp;')} <a href="${esc(s.u)}" rel="noopener nofollow">${esc(s.u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '').slice(0, 70))}</a>${s.n ? ` <span class="sn">${esc(s.n)}</span>` : ''}</li>`).join('')}</ol><p class="small">Wie wir Quellen auswählen: <a href="/redaktion/">Redaktion und Quellen</a>. Fehler gefunden? <a href="mailto:info@cogether.de?subject=Korrektur%20${encodeURIComponent(a.slug)}">Schreib uns</a>.</p></section>
 <section class="authorbox" id="autor"><div class="av" aria-hidden="true">${FZ(au.name[0])}</div><div><p class="kicker">Autor:in</p><h2>${au.name}</h2><p class="role">${au.role}</p><p>${au.blurb}</p><p><a href="${esc(au.url)}" rel="noopener">${au.name} bei CoGether kennenlernen</a></p></div></section>
 <aside class="cta"><h2>Mit jemandem darüber sprechen</h2><p>${au.cta} Coaching ist keine Therapie und ersetzt keine ärztliche oder psychotherapeutische Behandlung.</p><p><a class="btn" href="${esc(ctaUrl)}" rel="noopener">Erstgespräch mit ${au.name} ansehen</a></p></aside>
-${nets.links.length ? `<section class="netz"><h2>Im Netzwerk weiterlesen</h2><ul>${nets.links.map(l => `<li><a href="${l.u}" rel="noopener">${esc(l.t)}</a> <span class="sn">${l.p}</span></li>`).join('')}</ul></section>` : ''}
+${nets.links.length ? `<section class="netz"><h2>Im Netzwerk weiterlesen</h2><ul>${nets.links.map(l => `<li><a href="${utm(l.u, a.slug)}" rel="noopener">${esc(l.t)}</a> <span class="sn">${l.p}</span></li>`).join('')}</ul></section>` : ''}
 ${more.length ? `<section class="more"><h2>Weiterlesen</h2><div class="cards">${more.map(cardHtml).join('')}</div></section>` : ''}
 </article>`;
   let html = html0;

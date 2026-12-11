@@ -1,6 +1,6 @@
 # Selbstfokus
 
-> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 3. Dezember 2026.
+> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 11. Dezember 2026.
 
 ## Säulen
 
@@ -15,6 +15,11 @@
 
 ## Artikel
 
+- [Mentoring: Was Meta-Analysen über den Nutzen für Mentees zeigen](https://selbstfokus.de/artikel/mentoring-was-die-forschung-ueber-nutzen-zeigt/): Hilft Mentoring beruflich und persönlich? Eine Meta-Analyse zeigt Vorteile, aber kleine Effekte bei objektiven Ergebnissen wie dem Gehalt. Was Mentoring leisten kann und was nicht.
+- [Zeitmanagement: Was eine Meta-Analyse über Leistung und Wohlbefinden zeigt](https://selbstfokus.de/artikel/zeitmanagement-was-eine-meta-analyse-zeigt/): Hilft Zeitmanagement wirklich? Eine Meta-Analyse zeigt mittlere Zusammenhänge mit Leistung und Wohlbefinden, bei der Lebenszufriedenheit sogar stärker als bei der Leistung.
+- [Ziele setzen: Was 35 Jahre Zielsetzungsforschung zeigen und was offen bleibt](https://selbstfokus.de/artikel/ziele-setzen-was-die-zielsetzungsforschung-zeigt/): Locke und Latham fassen 35 Jahre Forschung zur Zielsetzungstheorie zusammen: Wirkmechanismen, Einflussfaktoren, Zufriedenheit und Grenzen. Ein ehrlicher Überblick ohne Rezepte.
+- [Schreiben über Belastendes: Was 146 Studien zeigen und wo die Grenzen liegen](https://selbstfokus.de/artikel/schreiben-ueber-belastendes-was-studien-zeigen/): Hilft es, sich Belastendes von der Seele zu schreiben? Eine Meta-Analyse mit 146 randomisierten Studien findet einen positiven, aber sehr kleinen Effekt. Mit Hinweisen zur Vorsicht.
+- [Hochstaplergefühl: Was ein Review mit 62 Studien über das Impostor-Syndrom zeigt](https://selbstfokus.de/artikel/hochstaplergefuehl-impostor-syndrom/): Sich wie ein Hochstapler fühlen trotz Leistung: Wie verbreitet das Impostor-Syndrom ist, was damit zusammenhängt und warum Behandlungsstudien noch fehlen. Mit Quellen.
 - [Hilfe suchen trotz Scham: Was ein Review mit 144 Studien über Stigma und Hilfesuche zeigt](https://selbstfokus.de/artikel/stigma-und-hilfe-suchen-was-studien-zeigen/): Warum suchen Menschen bei psychischen Belastungen so spät Hilfe? Ein Review mit 144 Studien und 90.189 Teilnehmenden zeigt, wie Stigma, Offenlegungssorgen und Selbstabwertung wirken.
 - [Selbstgespräch in der dritten Person: Was sieben Studien über Distanz zu sich selbst zeigen](https://selbstfokus.de/artikel/selbstgespraech-dritte-person-distanz-zu-sich-selbst/): Sich selbst mit dem eigenen Namen ansprechen, statt „ich“ zu sagen: Sieben Studien mit 585 Teilnehmenden zeigen, wie das Stress, Leistung und Bewertung beeinflussen kann.
 - [Mikropausen: Was kurze Pausen bei Energie und Leistung bringen](https://selbstfokus.de/artikel/mikropausen-kurze-pausen-bei-der-arbeit/): Helfen kurze Pausen zwischen Aufgaben? Eine Meta-Analyse mit 2.335 Teilnehmenden zeigt kleine Effekte auf Vitalität und Müdigkeit, bei der Leistung bleibt es unsicher.
