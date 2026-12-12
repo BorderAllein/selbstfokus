@@ -19,7 +19,7 @@ const GLOSS = require('./content/glossar.cjs');
 const AUS = require('./content/ausbau.cjs');
 const withAus = a => { const x = AUS[a.slug]; if (!x) return a; const body = a.body.slice(); let i = body.length - 1; while (i > 0 && !body[i].h) i--; const add = [{ h: 'So belastbar ist der Befund' }, ...x.evidenz, { h: x.uebung.titel }, { ol: x.uebung.schritte }]; body.splice(i, 0, ...add); return Object.assign({}, a, { body }); };
 const NET = Object.assign({}, require('./content/netzwerk.cjs'), require('./content/netzwerk2.cjs'), require('./content/netzwerk3.cjs'), require('./content/netzwerk4.cjs'));
-const SOCIAL = [['Instagram', 'https://www.instagram.com/cogether_official'], ['TikTok', 'https://www.tiktok.com/@borderallein_official'], ['YouTube', 'https://www.youtube.com/@cogether'], ['LinkedIn', 'https://de.linkedin.com/in/cogether']];
+const SOCIAL = [['Instagram', 'https://www.instagram.com/cogether_official'], ['TikTok', 'https://www.tiktok.com/@borderallein_official'], ['YouTube', 'https://www.youtube.com/@sindhieralleverr%C3%BCckt'], ['LinkedIn', 'https://de.linkedin.com/in/cogether']];
 // Fallback-Verlinkung: Artikel ohne Eintrag in content/netzwerk*.cjs bekommen 3 bis 4 Standardlinks je Säule. Jeder Artikel erhält mindestens einen Link auf cogether.de.
 const WK = s => 'https://cogether.de/wissen/' + s + '/', OBS = s => 'https://guidanceobservatory.com/analyses/' + s + '/';
 const L = (p, t, u) => ({ p, t, u });
