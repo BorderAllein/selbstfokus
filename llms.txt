@@ -1,6 +1,6 @@
 # Selbstfokus
 
-> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 12. Dezember 2026.
+> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 15. Dezember 2026.
 
 ## Säulen
 
@@ -15,6 +15,7 @@
 
 ## Artikel
 
+- [Gedankenwandern: Warum ein abschweifender Geist oft unglücklicher macht](https://selbstfokus.de/artikel/gedankenwandern-und-wohlbefinden/): Menschen denken fast so oft an etwas, das gerade nicht passiert, wie an das, was passiert. Eine Smartphone-Studie zeigt: Das macht typischerweise unglücklicher. Was daraus folgt und was nicht.
 - [Mentoring: Was Meta-Analysen über den Nutzen für Mentees zeigen](https://selbstfokus.de/artikel/mentoring-was-die-forschung-ueber-nutzen-zeigt/): Hilft Mentoring beruflich und persönlich? Eine Meta-Analyse zeigt Vorteile, aber kleine Effekte bei objektiven Ergebnissen wie dem Gehalt. Was Mentoring leisten kann und was nicht.
 - [Zeitmanagement: Was eine Meta-Analyse über Leistung und Wohlbefinden zeigt](https://selbstfokus.de/artikel/zeitmanagement-was-eine-meta-analyse-zeigt/): Hilft Zeitmanagement wirklich? Eine Meta-Analyse zeigt mittlere Zusammenhänge mit Leistung und Wohlbefinden, bei der Lebenszufriedenheit sogar stärker als bei der Leistung.
 - [Ziele setzen: Was 35 Jahre Zielsetzungsforschung zeigen und was offen bleibt](https://selbstfokus.de/artikel/ziele-setzen-was-die-zielsetzungsforschung-zeigt/): Locke und Latham fassen 35 Jahre Forschung zur Zielsetzungstheorie zusammen: Wirkmechanismen, Einflussfaktoren, Zufriedenheit und Grenzen. Ein ehrlicher Überblick ohne Rezepte.
