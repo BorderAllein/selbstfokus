@@ -1,6 +1,6 @@
 # Selbstfokus
 
-> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 16. Dezember 2026.
+> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 17. Dezember 2026.
 
 ## Säulen
 
@@ -15,6 +15,7 @@
 
 ## Artikel
 
+- [Psychologische Sicherheit: Warum sichere Räume Lernen möglich machen](https://selbstfokus.de/artikel/psychologische-sicherheit-teams-sichere-raeume/): Psychologische Sicherheit ist die geteilte Überzeugung, dass man in einer Gruppe Risiken eingehen kann, ohne bloßgestellt zu werden. Was Edmondsons Studie mit 51 Teams zeigt.
 - [Positive Psychologie: Was Übungen für Wohlbefinden laut Meta-Analyse bewirken](https://selbstfokus.de/artikel/positive-psychologie-uebungen-was-meta-analyse-zeigt/): Dankbarkeit, Stärken, Freundlichkeit: Eine Meta-Analyse über 51 Interventionen mit 4.266 Menschen zeigt mittlere Effekte auf Wohlbefinden und depressive Symptome und nennt Bedingungen.
 - [Gedankenwandern: Warum ein abschweifender Geist oft unglücklicher macht](https://selbstfokus.de/artikel/gedankenwandern-und-wohlbefinden/): Menschen denken fast so oft an etwas, das gerade nicht passiert, wie an das, was passiert. Eine Smartphone-Studie zeigt: Das macht typischerweise unglücklicher. Was daraus folgt und was nicht.
 - [Mentoring: Was Meta-Analysen über den Nutzen für Mentees zeigen](https://selbstfokus.de/artikel/mentoring-was-die-forschung-ueber-nutzen-zeigt/): Hilft Mentoring beruflich und persönlich? Eine Meta-Analyse zeigt Vorteile, aber kleine Effekte bei objektiven Ergebnissen wie dem Gehalt. Was Mentoring leisten kann und was nicht.
