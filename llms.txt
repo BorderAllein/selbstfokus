@@ -1,6 +1,6 @@
 # Selbstfokus
 
-> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 21. Dezember 2026.
+> Selbstfokus ist ein redaktionell unabhängiges Informations- und Entwicklungsportal für Selbstführung und Persönlichkeitsentwicklung. Herausgeber: BA Entertainment. Themen: Selbstführung, Selbstwert, emotionale Kompetenz, Persönlichkeitsentwicklung, Beziehungen und Kommunikation. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 23. Dezember 2026.
 
 ## Säulen
 
@@ -15,6 +15,7 @@
 
 ## Artikel
 
+- [Die Beziehung zum Coach: Warum die Arbeitsbeziehung im Coaching so wichtig ist](https://selbstfokus.de/artikel/die-beziehung-zum-coach-arbeitsbeziehung-wirkfaktor/): Eine gute Arbeitsbeziehung im Coaching hängt mit besseren Ergebnissen zusammen (r = 0,41) und mit weniger unerwünschten Effekten. Was die Meta-Analyse mit 3.563 Coachings zeigt.
 - [Wirkt Coaching? Was Meta-Analysen über die Wirkung von Coaching zeigen](https://selbstfokus.de/artikel/wirkt-coaching-was-meta-analysen-zeigen/): Wirkt Coaching wirklich? Drei Meta-Analysen zeigen mittlere Effekte auf Selbstregulation, Wohlbefinden und Leistung, nennen aber auch Grenzen. Eine ehrliche Einordnung mit Quellen.
 - [Feedback: Wann Rückmeldung hilft und wann sie die Leistung senkt](https://selbstfokus.de/artikel/feedback-annehmen-wann-es-hilft-und-schadet/): Feedback verbessert im Mittel die Leistung, aber über ein Drittel der Rückmeldungen verschlechterte sie. Was eine Meta-Analyse mit 607 Effektstärken über Aufmerksamkeit und Selbstbezug zeigt.
 - [Psychologische Sicherheit: Warum sichere Räume Lernen möglich machen](https://selbstfokus.de/artikel/psychologische-sicherheit-teams-sichere-raeume/): Psychologische Sicherheit ist die geteilte Überzeugung, dass man in einer Gruppe Risiken eingehen kann, ohne bloßgestellt zu werden. Was Edmondsons Studie mit 51 Teams zeigt.
